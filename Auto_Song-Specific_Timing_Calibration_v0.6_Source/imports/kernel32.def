@@ -1,0 +1,8 @@
+EXPORTS
+GetModuleHandleW
+VirtualAlloc
+VirtualFree
+VirtualProtect
+FlushInstructionCache
+CreateFileA
+WriteFile

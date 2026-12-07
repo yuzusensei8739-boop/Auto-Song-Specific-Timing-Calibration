@@ -1,0 +1,1 @@
+void MessageBoxA(void) {}
